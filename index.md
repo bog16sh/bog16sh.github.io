@@ -4,6 +4,12 @@
 
 ### Data analysis projects 
 
+[Layton Construction Data Competition (Winner)](https://github.com/bog16sh/Layton_Construction_data_competiton)
+
+<img src="/HomeCr.png"/>
+
+---
+
 [HomeCredit project](https://github.com/bog16sh/MSBA)
 
 <img src="/HomeCr.jpg"/>
