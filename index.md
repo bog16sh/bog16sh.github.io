@@ -6,7 +6,7 @@
 
 [Layton Construction Data Competition (Winner)](https://github.com/bog16sh/Layton_Construction_data_competiton)
 
-<img src="/HomeCr.png"/>
+<img src="/LC.png"/>
 
 ---
 
